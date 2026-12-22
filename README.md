@@ -3,7 +3,7 @@
 <table width="100%">
 <tr>
 <td width="64%" valign="middle">
-<p><sub>RECRUITER SIGNAL BRIEF · ranjantiwari01</sub></p>
+<p><sub>· ranjantiwari01</sub></p>
 <h1>Ranjan Kumar</h1>
 <h2> Aspiring AI engineer</h2>
 <p>Building things...
