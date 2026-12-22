@@ -98,7 +98,6 @@ CSE • AI/ML • Always learning</sub></p>
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=ranjantiwari01&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F334174612%3Fu%3D2ab901863ae78607f714f1ad9a7145644432df37%26v%3D4&v=recruiter-heatmap-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/heatmap?username=ranjantiwari01&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F334174612%3Fu%3D2ab901863ae78607f714f1ad9a7145644432df37%26v%3D4&v=recruiter-heatmap-1&mode=dark" width="100%" alt="Ranjan Kumar contribution activity" />
 </picture>
 </p>
 
