@@ -5,7 +5,7 @@
 <td width="64%" valign="middle">
 <p><sub>RECRUITER SIGNAL BRIEF · ranjantiwari01</sub></p>
 <h1>Ranjan Kumar</h1>
-<h2>Frontend or full-stack engineer</h2>
+<h2> Aspiring AI engineer</h2>
 <p>Building things...
 
 CSE • AI/ML • Always learning</p>
